@@ -22,7 +22,7 @@ kill -9 4056477
 
 ### 2 E:Sub-process /usr/bin/dpkg returned an error code(1)
 
-![6988b8c82d0ec302f03e7fca1be95f0](image/Untitled/6988b8c82d0ec302f03e7fca1be95f0.jpg)
+![6988b8c82d0ec302f03e7fca1be95f0](image/20250525 install firefox/6988b8c82d0ec302f03e7fca1be95f0.jpg)
 
 ```
 Setup snap "firefox"(6188)security profiles for auto-connectionsoad udev rules:exit status 1(cannot reludev output:Failed to wait for daemon to reply: connection timed out
@@ -34,7 +34,7 @@ E:Sub-process /usr/bin/dpkg returned an error code(1)
 
 
 
-![0e2f8dfef536e4a5253db20d536230b](image/Untitled/0e2f8dfef536e4a5253db20d536230b.jpg)
+![0e2f8dfef536e4a5253db20d536230b](image/20250525 install firefox/0e2f8dfef536e4a5253db20d536230b.jpg)
 
 文字解释
 
