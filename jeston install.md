@@ -14,3 +14,22 @@
 
 
 
+刷机遇到问题：
+
+- [【jetson重刷】gzip: /T808_JP6.1/Linux_for_Tegra/kernel/Image: not in gzip format ota_tools/version_upgr-CSDN博客](https://blog.csdn.net/qq_43298381/article/details/148723887?sharetype=blogdetail&sharerId=148723887&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
+
+- [Error: Unrecognized module SKU Error: Failed to generate images for external device-CSDN博客](https://blog.csdn.net/qq_43298381/article/details/148724132?sharetype=blogdetail&sharerId=148724132&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
+
+- 使用双系统ubuntu烧录容易遇到的问题；
+
+  - ```bash
+    Waiting for target to boot-up...
+    Waiting for device to expose ssh ......Waiting for device to expose ssh ...Run command: flash on fc00:1:1:0::2
+    SSH ready
+    mount.nfs: access denied by server while mounting [fc00:1:1:0::1]:/home/rooter/T808_JP6.1/Linux_for_Tegra/rootfs
+    Flash failure
+    Either the device cannot mount the NFS server on the host or a flash command has failed. Check your network setting (VPN, firewall,...) to make sure the device can mount NFS server. Debug log saved to /tmp/tmp.i19Yxc4kRT. You can access the target's terminal through "sshpass -p root ssh root@fc00:1:1:0::2" 
+    Cleaning up...
+    ```
+
+    - [Jetson NFS 挂载问题](https://chatgpt.com/c/68514b74-b8e0-8013-bd9a-9286ef99c39a);(问题解析，但是还没有解决)；
