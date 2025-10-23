@@ -4,6 +4,8 @@
 
 ## jeston刷机相关操作
 
+[故障后数据备份](https://blog.csdn.net/qq_43298381/article/details/153790908?sharetype=blogdetail&sharerId=153790908&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
+
 | 操作                                                         | 状态   |      |
 | ------------------------------------------------------------ | ------ | ---- |
 | [【刷机】jetpack5.1.1-----＞jetpack6.1-CSDN 博客](https://blog.csdn.net/qq_43298381/article/details/144114730?spm=1001.2014.3001.5502) |        |      |
@@ -11,6 +13,7 @@
 | [【记录】Jeston AGX Origin 装机问题后续](https://blog.csdn.net/qq_43298381/article/details/145456994?spm=1001.2014.3001.5502) |        |      |
 | [【装机】T906 Jeston AGX Origin厂家版本](https://blog.csdn.net/qq_43298381/article/details/145513895?sharetype=blogdetail&sharerId=145513895&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118) |        |      |
 | [【jetson】opencv编译支持gst cuda](https://blog.csdn.net/qq_43298381/article/details/145464049?spm=1001.2014.3001.5502) | 待完成 |      |
+|                                                              |        |      |
 
 
 
