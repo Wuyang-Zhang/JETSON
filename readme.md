@@ -8,9 +8,11 @@
 
 
 
-## jetson刷机相关操作
+## Jetson刷机相关操作
 
-[故障后数据备份](https://blog.csdn.net/qq_43298381/article/details/153790908?sharetype=blogdetail&sharerId=153790908&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
+- [故障后数据备份](https://blog.csdn.net/qq_43298381/article/details/153790908?sharetype=blogdetail&sharerId=153790908&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
+- 刷机后保命三连（重要）；(解决：JetPack 6.0 _ Ubuntu 22.04 （L4T 36.x ）一键彻底关闭自动更新脚本)
+
 
 | 操作                                                         | 状态   |      |
 | ------------------------------------------------------------ | ------ | ---- |
@@ -20,6 +22,16 @@
 | [【装机】T906 Jeston AGX Origin厂家版本](https://blog.csdn.net/qq_43298381/article/details/145513895?sharetype=blogdetail&sharerId=145513895&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)； |        |      |
 | [【jetson】opencv编译支持gst cuda](https://blog.csdn.net/qq_43298381/article/details/145464049?spm=1001.2014.3001.5502)； | 待完成 |      |
 |                                                              |        |      |
+
+
+
+### 相关bug
+
+| BUG                                                          | 解决                                                    |      |
+| ------------------------------------------------------------ | ------------------------------------------------------- | ---- |
+| Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process | reflash后配置基础工具\20250525 install firefox.md 问题1 |      |
+|                                                              |                                                         |      |
+|                                                              |                                                         |      |
 
 
 
@@ -44,3 +56,4 @@
     - [Jetson NFS 挂载问题](https://chatgpt.com/c/68514b74-b8e0-8013-bd9a-9286ef99c39a);(问题解析，但是还没有解决)；
 
 ## 场景应用
+

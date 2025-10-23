@@ -2,6 +2,7 @@
 
 ### 原始信息
 
+```bash
 [2025/05/23 17:38:35.203]  →  memM    )   -= .#̢␄n D ␑0@鬳a␡  ѕɁRCE FW context save task with MB2 loader␍␊
 I> dce : oem authentication of header done␍␊
 I> strt_pg_num(44816) num_of_pgs(1) read_buf(0x4739400d8)␍␊
@@ -765,63 +766,7 @@ I/TC: ftpm-helper PTA: fTPM DT 或 EKB 不可用。fTPM 配置不支持。␍␊
 I/TC: 主 CPU 切换到正常世界引导␍␊
   ␊
 Jetson UEFI 固件 (版本 36.4.0-gcid-37537400 构建于 2024-09-13T04:02:39+00:00)␍␊
-␊
 
-
-
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
-␊
   I/TC: 已禁用保留共享内存␍␊
 I/TC: 已启用动态共享内存␍␊
 I/TC: 已禁用正常世界虚拟化支持␍␊
@@ -831,6 +776,9 @@ I/TC: 已禁用异步通知␍␊
 I/TC: 警告: UEFI 变量保护未完全启用!␍␊
 
 断言 [FvbNorFlashStandaloneMm] /out/nvidia/optee_ftpm.t234-uefi/StandaloneMmOptee_RELEASE/edk2-nvidia/Silicon/NVIDIA/Drivers/FvbNorFlashDxe/FvbNorFlashStandaloneMm.c(937): ((BOOLEAN)(0==1))␍␊
+```
+
+
 
 ### 回答
 
