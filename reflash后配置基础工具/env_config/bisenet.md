@@ -1,6 +1,6 @@
 # sudo vi ~/.bashrc
 
-```
+```bash
 sudo gedit ~/.bashrc # bash env
 export PATH="/usr/local/cuda-12.6/bin:/usr/src/tensorrt/bin:$PATH"
 export LD_LIBRARY_PATH="/usr/local/cuda-12.6/lib64:$LD_LIBRARY_PATH"
@@ -8,7 +8,7 @@ export CUDA_HOME="/usr/local/cuda-12.6"
 source ~/.bashrc
 ```
 
-```
+```bash
 nvidia-smi
 ```
 
@@ -16,7 +16,7 @@ nvidia-smi
 
 https://repo.anaconda.com/miniconda/
 
-```
+```bash
 bash Miniconda3-latest-Linux-aarch64.sh   # /home/nvidia/miniconda3 yes
 conda create  -n  bisenet python=3.10 -y
 conda activate bisenet
@@ -24,9 +24,20 @@ conda activate bisenet
 
 # env  must first   torch will be install anto
 
-```
+```bash
 pip install loguru scikit-learn matplotlib tensorboard ptflops tqdm pandas thop pyyaml
 ```
+
+pip install PyQt5 ([sip](https://blog.csdn.net/qq_43298381/article/details/151908269?ops_request_misc=%257B%2522request%255Fid%2522%253A%252276cf5e0bf1e98222ab13cb57456c92b2%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fblog.%2522%257D&request_id=76cf5e0bf1e98222ab13cb57456c92b2&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~blog~first_rank_ecpm_v1~rank_v31_ecpm-1-151908269-null-null.nonecase&utm_term=SIP&spm=1018.2226.3001.4450))
+
+```python
+import sys
+sys.path.append(“/usr/lib/python3/dist-packages”)
+```
+
+pip install numpy==1.26.4
+
+pip install pymodbus==2.5.3
 
 # manul  already
 

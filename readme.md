@@ -28,11 +28,11 @@
 
 ### 相关bug
 
-| BUG                                                          | 解决                                                    |      |
-| ------------------------------------------------------------ | ------------------------------------------------------- | ---- |
-| Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process | reflash后配置基础工具\20250525 install firefox.md 问题1 |      |
-|                                                              |                                                         |      |
-|                                                              |                                                         |      |
+| BUG                                                          | 解决                                                         |      |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ---- |
+| Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process | [here](https://blog.csdn.net/qq_43298381/article/details/153803011?sharetype=blogdetail&sharerId=153803011&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118); |      |
+| error while loading shared libraries: libdouble-conversion.so.3 | [here](https://blog.csdn.net/qq_43298381/article/details/153802957?sharetype=blogdetail&sharerId=153802957&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118); |      |
+|                                                              |                                                              |      |
 
 
 
@@ -57,4 +57,8 @@
     - [Jetson NFS 挂载问题](https://chatgpt.com/c/68514b74-b8e0-8013-bd9a-9286ef99c39a);(问题解析，但是还没有解决)；
 
 ## 场景应用
+
+- [bisent](https://github.com/Wuyang-Zhang/JETSON/tree/main/reflash%E5%90%8E%E9%85%8D%E7%BD%AE%E5%9F%BA%E7%A1%80%E5%B7%A5%E5%85%B7/env_config);
+
+- [tesnorrt部署.md](https://github.com/Wuyang-Zhang/JETSON/blob/main/tesnorrt%E9%83%A8%E7%BD%B2.md);
 
