@@ -11,7 +11,8 @@
 ## Jetson刷机相关操作
 
 - [故障后数据备份](https://blog.csdn.net/qq_43298381/article/details/153790908?sharetype=blogdetail&sharerId=153790908&sharerefer=PC&sharesource=qq_43298381&spm=1011.2480.3001.8118)；
-- 刷机后保命三连（重要）；(解决：JetPack 6.0 _ Ubuntu 22.04 （L4T 36.x ）一键彻底关闭自动更新脚本)
+- 刷机后保命三连（重要）；(解决：JetPack 6.0 _ Ubuntu 22.04 （L4T 36.x ）一键彻底关闭自动更新脚本)；
+- tw_cfg_camera_ui（reflash后配置基础工具/tw_cfg_camera_ui.md ->相关解决方案）；
 
 
 | 操作                                                         | 状态   |      |

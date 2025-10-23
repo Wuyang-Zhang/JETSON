@@ -1,6 +1,6 @@
 ## 1  error while loading shared libraries: libdouble-conversion.so.3:
 
-```
+```bash
 nvidia@tegra-ubuntu:~$ sudo tw_cfg_camera_ui
 [sudo] password for nvidia: 
 tw_cfg_camera_ui: error while loading shared libraries: libdouble-conversion.so.3: cannot open shared object file: No such file or directory
@@ -17,7 +17,7 @@ sudo apt install libdouble-conversion3
 
 结果
 
-```
+```bash
 nvidia@tegra-ubuntu:~$ sudo apt install libdouble-conversion3
 Reading package lists... Done
 Building dependency tree... Done
@@ -56,5 +56,7 @@ nk
 
 安装完成后再次运行
 
+```bash
 sudo tw_cfg_camera_ui
+```
 
