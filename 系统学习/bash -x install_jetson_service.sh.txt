@@ -1,0 +1,116 @@
+(base) nvidia@tegra-ubuntu:~/Downloads/lanedetect-decision-72/deploy$ sudo bash -x install_jetson_service.sh
++ set -euo pipefail
++ ENV_NAME=bisenet-ultralytics1
++ CAMERA_CFG_BIN=
++ PYTHON_BIN=
++ SERVICE_NAME=vision-gateway
++ CAMERA_SERVICE_NAME=tw-camera
++++ dirname -- install_jetson_service.sh
+++ cd -- .
+++ pwd
++ SCRIPT_DIR=/home/nvidia/Downloads/lanedetect-decision-72/deploy
+++ cd -- /home/nvidia/Downloads/lanedetect-decision-72/deploy/..
+++ pwd
++ PROJECT_DIR=/home/nvidia/Downloads/lanedetect-decision-72
++ TEMPLATE=/home/nvidia/Downloads/lanedetect-decision-72/deploy/vision-gateway.service.in
++ CAMERA_TEMPLATE=/home/nvidia/Downloads/lanedetect-decision-72/deploy/tw-camera.service.in
++ [[ ! -f /home/nvidia/Downloads/lanedetect-decision-72/vision_gateway.py ]]
++ command -v conda
++ for candidate in "${HOME}/miniconda3/bin/conda" "/home/nvidia/miniconda3/bin/conda" "/opt/conda/bin/conda"
++ [[ -x /root/miniconda3/bin/conda ]]
++ for candidate in "${HOME}/miniconda3/bin/conda" "/home/nvidia/miniconda3/bin/conda" "/opt/conda/bin/conda"
++ [[ -x /home/nvidia/miniconda3/bin/conda ]]
++ CONDA_EXE=/home/nvidia/miniconda3/bin/conda
++ break
++ [[ -z /home/nvidia/miniconda3/bin/conda ]]
++ [[ -z '' ]]
+++ command -v tw_camera_cfg
++ CAMERA_CFG_BIN=/usr/local/bin/tw_camera_cfg
++ [[ -z /usr/local/bin/tw_camera_cfg ]]
++ [[ -z /usr/local/bin/tw_camera_cfg ]]
++ [[ ! -x /usr/local/bin/tw_camera_cfg ]]
+++ readlink -f /usr/local/bin/tw_camera_cfg
++ CAMERA_CFG_BIN=/usr/local/bin/tw_camera_cfg
++ [[ -z '' ]]
+++ /home/nvidia/miniconda3/bin/conda env list
+++ awk -v wanted=bisenet-ultralytics1 '
+            $1 == wanted { print $NF; exit }
+            $1 == "*" && previous == wanted { print $NF; exit }
+            { previous = $1 }
+        '
++ ENV_DIR=/home/nvidia/miniconda3/envs/bisenet-ultralytics1
++ [[ -n /home/nvidia/miniconda3/envs/bisenet-ultralytics1 ]]
++ PYTHON_BIN=/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python
++ [[ -z /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python ]]
++ [[ ! -x /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python ]]
++ [[ -z /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python ]]
++ [[ ! -x /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python ]]
+++ readlink -f /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python
++ PYTHON_BIN=/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10
++ echo '检查视觉网关 Python 环境：/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10'
+检查视觉网关 Python 环境：/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10
++ /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10 -c 'import numpy,yaml,pymodbus; print("Python环境检查通过")'
+Python环境检查通过
++ INSTALL_USER=nvidia
+++ id -gn nvidia
++ INSTALL_GROUP=nvidia
+++ mktemp
++ TMP_SERVICE=/tmp/tmp.jEJK88VYGD
+++ mktemp
++ TMP_CAMERA_SERVICE=/tmp/tmp.sBtzaoljqY
++ trap 'rm -f "${TMP_SERVICE}" "${TMP_CAMERA_SERVICE}"' EXIT
++ sed -e 's|@USER@|nvidia|g' -e 's|@GROUP@|nvidia|g' -e 's|@PROJECT_DIR@|/home/nvidia/Downloads/lanedetect-decision-72|g' -e 's|@PYTHON_BIN@|/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10|g' /home/nvidia/Downloads/lanedetect-decision-72/deploy/vision-gateway.service.in
++ sed -e 's|@CAMERA_CFG_BIN@|/usr/local/bin/tw_camera_cfg|g' /home/nvidia/Downloads/lanedetect-decision-72/deploy/tw-camera.service.in
++ echo '安装 tw-camera.service 和 vision-gateway.service'
+安装 tw-camera.service 和 vision-gateway.service
++ echo '  用户：nvidia:nvidia'
+  用户：nvidia:nvidia
++ echo '  项目：/home/nvidia/Downloads/lanedetect-decision-72'
+  项目：/home/nvidia/Downloads/lanedetect-decision-72
++ echo '  Python：/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10'
+  Python：/home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10
++ echo '  相机初始化：sudo /usr/local/bin/tw_camera_cfg'
+  相机初始化：sudo /usr/local/bin/tw_camera_cfg
++ sudo install -m 0644 /tmp/tmp.sBtzaoljqY /etc/systemd/system/tw-camera.service
++ sudo install -m 0644 /tmp/tmp.jEJK88VYGD /etc/systemd/system/vision-gateway.service
++ sudo systemctl daemon-reload
++ sudo systemctl enable tw-camera.service vision-gateway.service
++ sudo systemctl restart tw-camera.service
++ sudo systemctl restart vision-gateway.service
++ echo
+
++ sudo systemctl --no-pager --full status tw-camera.service
+● tw-camera.service - TW Camera Runtime
+     Loaded: loaded (/etc/systemd/system/tw-camera.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-08-12 12:22:49 UTC; 57ms ago
+   Main PID: 13143 (tw_camera_cfg)
+      Tasks: 1 (limit: 18449)
+     Memory: 176.0K
+        CPU: 3ms
+     CGroup: /system.slice/tw-camera.service
+             └─13143 /usr/local/bin/tw_camera_cfg
+
+Aug 12 12:22:49 tegra-ubuntu systemd[1]: Started TW Camera Runtime.
++ echo
+
++ sudo systemctl --no-pager --full status vision-gateway.service
+● vision-gateway.service - Lane Detect Vision Gateway
+     Loaded: loaded (/etc/systemd/system/vision-gateway.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-08-12 12:22:49 UTC; 54ms ago
+   Main PID: 13149 (python3.10)
+      Tasks: 1 (limit: 18449)
+     Memory: 5.2M
+        CPU: 48ms
+     CGroup: /system.slice/vision-gateway.service
+             └─13149 /home/nvidia/miniconda3/envs/bisenet-ultralytics1/bin/python3.10 -u /home/nvidia/Downloads/lanedetect-decision-72/vision_gateway.py --host 192.168.2.24 --port 5021 --video-host 192.168.1.22 --video-port 4025
+
+Aug 12 12:22:49 tegra-ubuntu systemd[1]: Started Lane Detect Vision Gateway.
++ echo
+
++ echo '安装完成。以后 Jetson 开机会先启动相机服务，再启动视觉网关。'
+安装完成。以后 Jetson 开机会先启动相机服务，再启动视觉网关。
++ echo '相机日志：sudo journalctl -u tw-camera -f'
+相机日志：sudo journalctl -u tw-camera -f
++ echo '实时日志：sudo journalctl -u vision-gateway -f'
+实时日志：sudo journalctl -u vision-gateway -f
++ rm -f /tmp/tmp.jEJK88VYGD /tmp/tmp.sBtzaoljqY
